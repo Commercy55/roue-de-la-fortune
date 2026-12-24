@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Règles du jeu et astuces - Roue de la Fortune</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Polices Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: radial-gradient(circle at top, #1e1b4b 0%, #0f172a 55%, #020617 100%);
+            min-height: 100vh;
+            color: #f8fafc;
+        }
+        .font-display {
+            font-family: 'Montserrat', sans-serif;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen antialiased">
+
+    <!-- En-tête -->
+    <header class="w-full bg-slate-900/80 backdrop-blur-md border-b border-amber-400/20 sticky top-0 z-30">
+        <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-yellow-300 to-amber-600 flex items-center justify-center shadow-lg text-slate-950 font-display font-black text-xl">
+                    ?
+                </div>
+                <div>
+                    <h1 class="font-display font-extrabold text-lg sm:text-xl tracking-wide bg-gradient-to-r from-yellow-200 via-yellow-400 to-amber-500 bg-clip-text text-transparent">
+                        AIDE & RÈGLES DU JEU
+                    </h1>
+                    <p class="text-[11px] sm:text-xs text-slate-400 font-medium">Roue de la Fortune</p>
+                </div>
+            </div>
+
+            <a href="index.html" class="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm shadow transition">
+                ← Retour au jeu
+            </a>
+        </div>
+    </header>
+
+    <!-- Contenu principal -->
+    <main class="flex-1 w-full max-w-4xl mx-auto px-4 py-8 flex flex-col gap-6">
+
+        <!-- Section Règles du jeu -->
+        <section class="bg-slate-900/70 border border-slate-700/80 rounded-3xl p-5 sm:p-8 shadow-2xl">
+            <h2 class="font-display font-bold text-xl sm:text-2xl text-amber-300 mb-4 flex items-center gap-2">
+                <span>📜</span> Règles du jeu
+            </h2>
+            <div class="text-slate-200 text-sm sm:text-base leading-relaxed space-y-3">
+                <!-- REMPLACEZ LES ??? PAR VOS RÈGLES DU JEU -->
+                <p>- Une roue mentionnée avec des points selectionnés au hasard et qui s'additionnent suivant le nombre de lettres trouvées ,ou à défaut remise à zéro si la case banqueroute est sélectionnée.
+				chaque lettre trouvée donne droit à rejouer sauf exeption : mauvaise lettre ou case banqueroute mettent en pause 5mn pour permettre aux autres joueurs de participer.
+				- Cliquer sur faire tourner la roue.</p>
+                <p>- Les lettres de l'alphabet sont affichées en dessous de la roue , faites votre choix de lettre. Si bonne lettres, celles-ci s'affichent à l'emplacement prévu pour recomposer la phrase ou l'inscription à déchiffrer.
+				Le theme , inscrit en dessous des lettres , vous oriente pour deviner.Lettres vertes bonnes rejouer, rouges passer son tour 5mn</p>
+                <p>- Proposition : vous pouvez proposer à tout moment ,après le choix d'une bonne lettre, sans avoir découvert toutes les autres, la solution qui vous vient à l'esprit. Respecter la casse( pas de fautes).
+				si erreur, passez son tour 5mn.
+				- Gagnant: si vous trouvez avant que toutes les lettres soient découvertes,le résultat s'affichera publiquement sous conditions: voir astuces.
+                Le gagnant peut s'inscrire , si il le désire , et garder une attestation qui mémorise son nom, date et heure et durée de sa partie.</p>
+            </div>
+        </section>
+
+        <!-- Section Astuces -->
+        <section class="bg-slate-900/70 border border-slate-700/80 rounded-3xl p-5 sm:p-8 shadow-2xl">
+            <h2 class="font-display font-bold text-xl sm:text-2xl text-emerald-300 mb-4 flex items-center gap-2">
+                <span>💡</span> Astuces
+            </h2>
+            <div class="text-slate-200 text-sm sm:text-base leading-relaxed space-y-3">
+                <!-- REMPLACEZ LES ??? PAR VOS ASTUCES -->
+                <p>- ATTENTION: le jeu enregistre votre propre résultat même si d'autres joueurs sont en même temps que vous 
+				à participer. Personne ne voient ce que l'autre joue en ligne pendant son jeu sauf si vous pensez à l'astuce qui suit.</p>
+                <p>- ASTUCE: sur ordinateur, manipulez régulièrement la touche F12 pour actualiser et voir qui a deviné d'autres lettres.
+				Vous pouvez ainsi avant les autres, trouver la solution plus vite jouer votre lettre et proposer la solution.</p>
+                <p>- ASTUCE: sur téléphone ou tablette, même principe il faut actualiser pour berner les joueurs adverses.
+				Cliquer sur les 3 petits points en haut à droite, et dans l'onglet avec une flêche ronde, ACTUALISER ,ainsi vous afficherez
+				ce que les autres joueurs ont trouvé. Le jeu est terminé quand vous voyez la totalité de la solution , si personne ne s'est inscrit 
+                alors qu'il a trouvé , les autres peuvent le faire à sa place.				
+				Conserver le ticket ou le publier si vous le désirez, le joindre en commentaire sur la page du groupe, Commercy ses environs et ses mémoires à l'adresse ci-dessous : 
+                				
+        <p>
+    Retrouvez la discussion sur Facebook :
+    <a href="https://www.facebook.com/groups/52230994023/permalink/10164696804874024/" target="_blank" rel="noopener noreferrer" class="text-amber-300 underline hover:text-amber-200 break-all">
+        Cliquez ici pour ouvrir le lien Facebook
+    </a>
+</p>
+    
+				Le jeu reste en stand by avec la solution d'affichée, durant tout le temps qu'une autre énigme soit proposée.
+				Bon jeu à tous et soyez surtout le plus rapide. Jack</p>
+            </div>
+        </section>
+
+        <!-- Bouton de retour en bas de page -->
+        <div class="text-center pt-2">
+            <a href="index.html" class="inline-block px-6 py-3 rounded-2xl bg-gradient-to-r from-yellow-300 via-amber-400 to-amber-500 text-slate-950 font-display font-black text-sm uppercase tracking-wider shadow-lg hover:scale-105 transition">
+                🎡 Retourner jouer
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="w-full py-4 text-center text-xs text-slate-500 border-t border-slate-800/70">
+        Roue de la Fortune • Page d'aide
+    </footer>
+
+</body>
+</html>
